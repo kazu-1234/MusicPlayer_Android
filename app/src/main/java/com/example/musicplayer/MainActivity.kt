@@ -114,7 +114,7 @@ import java.util.Collections
 
 // --- アプリ情報 ---
 // v2.5.4: スキャンクラッシュ修正 & バックグラウンドサービス統合
-private const val APP_VERSION = "v3.1.0"
+private const val APP_VERSION = "v3.1.1"
 private const val GEMINI_MODEL_VERSION = "Final Build 2026-01-15 v72"
 
 // --- アルバムアートキャッシュ (v2.5.0: 永続化対応) ---

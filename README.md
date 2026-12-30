@@ -56,3 +56,5 @@ Releasesページ (https://github.com/kazu-1234/MusicPlayer_Android/releases) �
 ## ライセンス
 
 このプロジェクトは MIT License で公開しています。詳しい内容は LICENSE ファイルを確認してください。
+
+同梱している部品のライセンス原文は [app/src/main/assets/licenses](app/src/main/assets/licenses) にあります。APK の中にも同じものが入っています。
